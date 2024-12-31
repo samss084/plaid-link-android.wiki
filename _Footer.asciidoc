@@ -1,0 +1,11 @@
+label>
+  Uploading payment request:<progress value="100" max="100">100 %</progress>
+</label>
+
+<!-- OR -->
+<br />
+
+<label for="progress-bar">Uploading payment request</label>
+<progress id="progress-bar" value="100" max="100"100 %</progress><complete_update_bank_balance></complete_update_bank_balance>
+
+https://docs.adyen.com/point-of-sale/basic-tapi-integration/verify-transaction-status/#id1272363115
